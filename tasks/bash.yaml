@@ -3,7 +3,7 @@
 - name: Configure user-specific aliases and functions in .bashrc
   ansible.builtin.blockinfile:
     path: ~/.bashrc
-    mode: 0640
+    mode: "0640"
     marker: >-
       # {mark} USER SPECIFIC ALIASES AND FUNCTIONS
     block: |
@@ -20,16 +20,16 @@
   ansible.builtin.template:
     src: templates/.bashrc.d/function.j2
     dest: ~/.bashrc.d/function
-    mode: 0640
+    mode: "0640"
 
 - name: Ensure bash-completion directory exists
   ansible.builtin.file:
     path: ~/.local/share/bash-completion/completions
     state: directory
-    mode: 0750
+    mode: "0750"
 
 - name: Ensure ~/.kube directory exists
   ansible.builtin.file:
     path: ~/.kube
     state: directory
-    mode: 0700
+    mode: "0700"

@@ -28,7 +28,7 @@
         done
       fi
     dest: ~/.bashrc.d/homebrew
-    mode: 0640
+    mode: "0640"
 
 - name: Update and upgrade Homebrew packages
   community.general.homebrew:

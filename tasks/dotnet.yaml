@@ -17,7 +17,7 @@
   ansible.builtin.file:
     path: ~/.local/bin
     state: directory
-    mode: 0750
+    mode: "0750"
 
 - name: Download dotnet installation script
   ansible.builtin.get_url:

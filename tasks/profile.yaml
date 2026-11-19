@@ -8,7 +8,7 @@
 - name: Configure oh-my-posh in .profile
   ansible.builtin.blockinfile:
     path: ~/.profile
-    mode: 0640
+    mode: "0640"
     marker: >-
       # {mark} Oh My Posh
     block: |

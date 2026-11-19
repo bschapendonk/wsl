@@ -10,7 +10,7 @@
       {% if ansible_inventory is defined and ansible_inventory | length > 0 %}
       inventory={{ ansible_inventory | join(',') }}
       {% endif %}
-    mode: 0640
+    mode: "0640"
 
 - ansible.builtin.pip:
     name:
