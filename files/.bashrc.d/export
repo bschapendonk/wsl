@@ -5,7 +5,11 @@ export GH_TELEMETRY=false
 export DOTNET_ROOT=$HOME/.dotnet
 export PATH=$PATH:$DOTNET_ROOT:$DOTNET_ROOT/tools
 
-export SSH_SK_HELPER="/mnt/c/Windows/System32/OpenSSH/ssh-sk-helper.exe"
+# Windows 11 default SSH_SK_HELPER location
+# export SSH_SK_HELPER="/mnt/c/Windows/System32/OpenSSH/ssh-sk-helper.exe"
+
+# winget install "openssh preview"
+export SSH_SK_HELPER="/mnt/c/Program Files/OpenSSH/ssh-sk-helper.exe"
 
 # export EDITOR="code --new-window --wait"
 export EDITOR="nano"
